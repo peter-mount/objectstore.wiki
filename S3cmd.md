@@ -4,6 +4,7 @@ S3cmd is written in Python. It's an open source project available under GNU Publ
 
 Versions tested:
 * 1.6.1-1 via apt-get
+* 2.0.2 via sourceforge tar ball
 
 ## Installation
 Install S3cmd from http://s3tools.org/s3cmd

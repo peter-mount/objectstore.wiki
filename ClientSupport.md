@@ -4,4 +4,4 @@ The following table lists the features against the supported S3 clients and what
 | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | [[Minio]] | Yes | Yes | N/A | Yes | Yes | Yes | Yes |
 | [[AWScli]] | | | | | | | |
-| [[S3cmd]] | | | | | | | |
+| [[S3cmd]] | Yes | | Yes | | | Yes | Yes |

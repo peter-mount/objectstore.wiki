@@ -1,5 +1,7 @@
 Minio Client (mc) provides a modern alternative to UNIX commands like ls, cat, cp, mirror, diff etc. It supports filesystems and Amazon S3 compatible cloud storage service (AWS Signature v2 and v4).
 
+The latest version we've tested: 2018-09-10T23:39:12Z
+
 # Documentation & download instructions
 These are here: https://docs.minio.io/docs/minio-client-complete-guide
 

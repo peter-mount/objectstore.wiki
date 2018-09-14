@@ -4,7 +4,7 @@ The following table lists the features against the supported S3 clients and what
 | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | [[Minio mc\|Minio]] | Yes | Yes | N/A | Yes | Yes | Yes | Yes |
 | [[AWS cli\|AWScli]] | Fail | Yes | Yes | Fail | Yes | Yes | Yes |
-| [[s3cmd\|S3cmd]] | Yes | 2.0.2 | Yes | Fail | 2.0.2 | Yes | Yes |
+| [[s3cmd\|S3cmd]] | Yes | 2.0.2 | Yes | 2.0.2<br/>if --disable-multipart<br/>is used | 2.0.2 | Yes | Yes |
 
 Here:
 * Yes means the feature is supported

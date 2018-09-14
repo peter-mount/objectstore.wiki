@@ -10,6 +10,6 @@ Here:
 * Yes means the feature is supported
 * No means the feature is not supported by us for this client
 * N/A means the client does not support this feature
-* Version number means the feature is supported from a specific version & is most likely not working before that version
+* Version number means the feature is supported from a specific version of the client & is most likely not working before that version
 * Fail means the client fails for some reason
 * Blank means it's not supported or not yet been tested

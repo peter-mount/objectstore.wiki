@@ -6,19 +6,13 @@ It is loosely based on [gofakes3](https://github.com/johannesboyne/gofakes3) by 
 
 ## Supported features
 
-* Create bucket
-* Delete bucket
-* List buckets
-* Create object
-* List objects
-* Retrieve object
-* Delete object
+* Create, list & delete buckets
+* Create, list, retrieve & delete objects
 * Docker container
 
 ## Supported clients
-These are only partially tested so far:
-* aws command line
-* minio client (mc) - deleting buckets and objects does not work as it uses an odd API
+
+The full list of supported clients an what they do support is now in the [[ClientSupport]] page
 
 ## ToDo
 * Add authentication

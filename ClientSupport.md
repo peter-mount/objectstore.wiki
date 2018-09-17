@@ -3,8 +3,8 @@ The following table lists the features against the supported S3 clients and what
 | Client | Create<br/>Bucket | List<br/>Buckets | Delete<br/>Buckets | Create<br/>Object | List<br/>Objects | Get<br/>Object | Delete<br/>Object |
 | :--- | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | [[Minio mc\|Minio]] | Yes | Yes | N/A | Yes | Yes | Yes | Yes |
-| [[AWS cli\|AWScli]] | Fail | Yes | Yes | Fail | Yes | Yes | Yes |
-| [[s3cmd\|S3cmd]] | Yes | 2.0.2 | Yes | 2.0.2<br/>if --disable-multipart<br/>is used | 2.0.2 | Yes | Yes |
+| [[AWS cli\|AWScli]] | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| [[s3cmd\|S3cmd]] | Yes | 2.0.2 | Yes | 2.0.2 | 2.0.2 | Yes | Yes |
 
 Here:
 * Yes means the feature is supported

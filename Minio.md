@@ -9,6 +9,7 @@ These are here: https://docs.minio.io/docs/minio-client-complete-guide
 ## Config
 
 Until we support authentication use the following:
+
     mc config host add objectstore http://127.0.0.1:8080 dummy BKIKJAA5BMMU2RHO6IBB V7f1CwQqAcwo80UEIJEjc5gVQUSSx5ohQ9GSrr12
 
 Those are dummy keys but will allow mc to add your server to it, just replace objectstore with some meaningful name, 127.0.0.1 to the host & 8080 to the port running the server.

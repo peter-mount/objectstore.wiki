@@ -9,6 +9,7 @@ It is loosely based on [gofakes3](https://github.com/johannesboyne/gofakes3) by 
 * Create, list & delete buckets
 * Create, list, retrieve & delete objects
 * Docker container
+* [[Event Notification]]
 
 ## Supported clients
 

@@ -10,6 +10,7 @@ It is loosely based on [gofakes3](https://github.com/johannesboyne/gofakes3) by 
 * Create, list, retrieve & delete objects
 * Docker container
 * [[Event Notification]]
+* [[Authentication]]
 
 ## Supported clients
 

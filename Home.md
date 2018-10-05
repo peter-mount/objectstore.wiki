@@ -16,11 +16,6 @@ It is loosely based on [gofakes3](https://github.com/johannesboyne/gofakes3) by 
 
 The full list of supported clients an what they do support is now in the [[ClientSupport]] page
 
-## ToDo
-* Add authentication
-* Add ACL control
-* Add Event notification using RabbitMQ (similar to how [Minio](https://github.com/minio/minio) does)
-
 ## Similar notable projects
 - https://github.com/johannesboyne/gofakes3 also written in Go & where I started this from
 - https://github.com/minio/minio **not similar but powerfull ;-)**
